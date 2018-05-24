@@ -9,6 +9,8 @@ In the next links there is information about being a contributor, the coding sty
 - [Contributing][contributing]
 - [Coding style guidelines][coding-style-guidelines]
 
+Thank you for your contribution!
+
 [**adidas**][adidas]
 
 [adidas]: https://www.adidas.com/us/
