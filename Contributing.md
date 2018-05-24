@@ -1,6 +1,6 @@
 # Contributing to adidas projects
 
-These are the general contribution guidelines for the [adidas][adidas-github] projects. In this document there are several sections explaining how to contribute with code, how to report either an issue or a new feature, how to prepare a pull request and so on.
+These are the general contribution guidelines for the [adidas][adidas-github] projects. In this document there are several sections explaining how to contribute with code, how to report either an issue or a new feature, how to prepare a pull request, the code review process, etc.
 
 adidas wants you to be part of the public code.
 
@@ -21,8 +21,6 @@ Our code of conduct reflect our values, so we want you to be part of this having
 - **Respect**: we are working to share our work with you, so, we want to grow with you, let us discuss to come to an agreement with good behavior and manners. Personal attacks should never happen, we are, all together, working to improve the open source. Be careful with the words that you choose, the communication is the most important thing. We do not accept: jokes, sexually explicit or violent content, insults, etc.
 - **Open mind**: there are people from a lot of countries working in adidas, so the adidas culture promotes diversity, let us do the same regarding the public code. Diversity is welcome, it does not matter the nationality, race, ethnicity, gender, age, social class, religion and so on to be a contributor, we are sure that unity creates strength.
 - **Understanding**: despite the fact that English is the core language for open source projects, it is not the mother language for a lot of people. Let us use appropriate sentences and explain the ideas as better as you can. Try to understand other points of view, if you disagree, start a discussion and try to come to an agreement which satisfies the parties involved.
-
-Please, email us at conduct@adidas.com if you see unacceptable behavior and we have to take any action.
 
 - Description of the issue.
 - List of people involved: name/nickname.
@@ -94,7 +92,7 @@ Take into account the next points:
 
 When the pull request is merged, you can delete your local branch and pull the changes merged on the main adidas repository.
 
-Finally, thanks for your contribution!
+Finally, thank you for your contribution!
 
 ### Coding guidelines
 
@@ -146,8 +144,10 @@ Please, sign the adidas Contributor License Agreement (_CLA_) before opening you
  
 ----
 
+Thank you for your contribution!
+
 [**adidas**][adidas]
- 
+
 [adidas]: https://www.adidas.com/us/
 [adidas-github]: https://github.com/adidas
 [online-editor]: https://repl.it
