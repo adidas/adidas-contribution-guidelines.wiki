@@ -10,7 +10,6 @@ adidas wants you to be part of the public code.
     - [Development process](#development-process)
     - [Coding guidelines](#coding-guidelines)
     - [Naming conventions](#naming-conventions)
-- [Signing the CLA](#signing-the-cla)
 
 ## Code of Conduct
 
@@ -22,10 +21,7 @@ Our code of conduct reflect our values, so we want you to be part of this having
 - **Open mind**: there are people from a lot of countries working in adidas, so the adidas culture promotes diversity, let us do the same regarding the public code. Diversity is welcome, it does not matter the nationality, race, ethnicity, gender, age, social class, religion and so on to be a contributor, we are sure that unity creates strength.
 - **Understanding**: despite the fact that English is the core language for open source projects, it is not the mother language for a lot of people. Let us use appropriate sentences and explain the ideas as better as you can. Try to understand other points of view, if you disagree, start a discussion and try to come to an agreement which satisfies the parties involved.
 
-- Description of the issue.
-- List of people involved: name/nickname.
-- Evidences, links, etc.
-- Any additional useful information.
+Let us all make a better open source community.
 
 ## Opening issues and requesting features
 
@@ -136,12 +132,6 @@ The body shows the hash of the reverted commit to be able to check the changes a
 
 Learn more about [undo changes][git-undo-changes].
 
-## Signing the CLA
-
-Please, sign the adidas Contributor License Agreement (_CLA_) before opening your first pull request for any of the adidas repositories, it has to be done just once. Once the _CLA_ is signed, your modifications could be accepted.
-
-[Sign the Contributor License Agreement](https://github.com/adidas).
- 
 ----
 
 Thank you for your contribution!
