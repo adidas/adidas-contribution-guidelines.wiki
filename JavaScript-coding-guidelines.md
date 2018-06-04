@@ -736,20 +736,20 @@ class Foo {
 
 ### ES7 - EcmaScript 2016
 
-See [Babel preset ES2016][babel-preset-2016].
-
 New features:
+
 - `Array.prototype.includes`.
 - Decorators.
 - Exponentiation operator: `**`.
 
 ES7 new features work well with existing rules hence no additional rules are required.
 
+See Babel configuration in the package [Babel preset ENV][babel-preset-env].
+
 ### ES8 - EcmaScript 2017
 
-See [Babel preset ES2017][babel-preset-2017].
-
 New features:
+
 - Shared memory and atomics.
 - String padding: `padStart`/`padEnd`.
 - Object methods: `values`/`entries`, `getOwnPropertyDescriptors`.
@@ -757,7 +757,10 @@ New features:
 - Asynchronous code with `async`/`await`.
 
 Most ES8 features work well with existing rules but:
+
 - To keep consistency with previous rules, trailing commas are still discouraged.
+
+See Babel configuration in the package [Babel preset ENV][babel-preset-env].
 
 ### JSX - JavaScript Extension
 
@@ -801,8 +804,7 @@ All of the configurations are in the repository [_js-linter-configs_][js-linter-
 [google-js-style-guide]: https://google.github.io/styleguide/jsguide.html
 [function-vs-arrow]: https://stackoverflow.com/questions/22939130/when-should-i-use-arrow-functions-in-ecmascript-6/23045200#23045200
 [babel-preset-react]: https://www.npmjs.com/package/babel-preset-react
-[babel-preset-es2016]: https://www.npmjs.com/package/babel-preset-es2016
-[babel-preset-es2017]: https://www.npmjs.com/package/babel-preset-es2017
+[babel-preset-env]: https://www.npmjs.com/package/babel-preset-env
 [eslint-tool]: https://eslint.org/
 [js-linter-configs]: https://github.com/adidas/js-linter-configs
 [eslint-config-adidas-babel]: https://www.npmjs.com/package/eslint-config-adidas-babel
