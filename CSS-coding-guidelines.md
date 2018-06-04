@@ -330,7 +330,7 @@ The recommendation is to use mixins if the code generated depends on some value 
 
 In order to check most of the style rules, there is a configuration using the [stylelint] tool for several CSS languages. According to its documentation: _the linter is powered by PostCSS, so it can be configured and extended to understand any syntax that PostCSS can parse, including Sass, SugarSS, and Less_.
 
-The configurations is in the repository [_js-linter-configs_][js-linter-configs], and available via NPM:
+The stylelint configuration is in the repository [_js-linter-configs_][js-linter-configs], and available via NPM:
 
 - [_CSS stylelint config_][stylelint-config-adidas]
 
@@ -348,4 +348,5 @@ The configurations is in the repository [_js-linter-configs_][js-linter-configs]
 [bem]: http://getbem.com/
 [stylelint]: https://stylelint.io/
 [stylelint-config-adidas]: https://www.npmjs.com/package/stylelint-config-adidas
+[js-linter-configs]: https://github.com/adidas/js-linter-configs
 [bem-introduction]: http://getbem.com/introduction/
