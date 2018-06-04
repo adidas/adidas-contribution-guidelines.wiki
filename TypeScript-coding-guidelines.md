@@ -132,6 +132,7 @@ The configuration is in the repository [_js-linter-configs_][js-linter-configs].
 - [TypeScript specification][typescript-specification]
 - [ESLint Homepage [ESLint]][eslint-tool]
 - [TSLint Homepage [TSLint]][tslint-tool]
+- [JSDoc][use-jsdoc]
 
 [typescript-homepage]: http://www.typescriptlang.org/
 [typescript-specification]: https://github.com/Microsoft/TypeScript/blob/master/doc/spec.md
@@ -139,3 +140,5 @@ The configuration is in the repository [_js-linter-configs_][js-linter-configs].
 [tslint-tool]: https://github.com/palantir/tslint
 [js-linter-configs]: https://github.com/adidas/js-linter-configs
 [tslint-config-adidas]: https://www.npmjs.com/package/tslint-config-adidas
+[object-oriented-programming]: https://en.wikipedia.org/wiki/Object-oriented_programming
+[use-jsdoc]: http://usejsdoc.org/
