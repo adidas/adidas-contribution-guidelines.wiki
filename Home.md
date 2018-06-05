@@ -6,8 +6,8 @@ In this wiki you can find guidelines to contribute in the public [adidas][adidas
 
 In the next links there is information about being a contributor, the coding style guidelines and other useful information.
 
-- [Contributing][contributing]
-- [Coding style guidelines][coding-style-guidelines]
+- [Contributing]
+- [[Coding style guidelines]]
 
 Thank you for your contribution!
 
