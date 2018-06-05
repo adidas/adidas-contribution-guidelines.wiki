@@ -98,7 +98,7 @@ Most of the projects have automated tasks to check the coding guidelines using s
 
 The coding guidelines depend on the language used in the project, however, some projects can set different rules if it is necessary for any reason, check the `CONTRIBUTING.md` file.
 
-The coding style guidelines for the different languages can be found at the [[coding style guidelines|Coding style guidelines]] page.
+The coding style guidelines for the different languages can be found at the coding style guidelines page.
 
 ### Naming conventions
 
