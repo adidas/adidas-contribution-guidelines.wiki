@@ -1,6 +1,6 @@
 # TypeScript coding guidelines
 
-The rules applied in the adidas [[JavaScript coding guidelines]] are also applied to TypeScript, so this document shows only the TypeScript specific rules.
+The rules applied in the adidas JavaScript coding guidelines are also applied to TypeScript, so this document shows only the TypeScript specific rules.
 
 See [TypeScript specification][typescript-specification] in GitHub.
 
