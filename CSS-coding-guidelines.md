@@ -18,6 +18,7 @@ Another good document for CSS good practices is the [code guide by @mdo][css-cod
     - [Import](#import)
     - [Variables](#variables)
     - [Mixins](#mixins)
+    - [Autoprefixer](#autoprefixer)
 - [Linting tools](#linting-tools)
 - [Links of interest](#links-of-interest)
 
@@ -201,16 +202,22 @@ For more information, read the [BEM introduction][bem-introduction].
 
 All the CSS basic rules are applied also to the preprocessed CSS languages, such as [LESS][css-preprocessor-less] or [SASS][css-preprocessor-sass], however, they define other useful aspects with some specific rules.
 
-The next rules can be applied, almost, to all the languages.
+On the other hand, [PostCSS][css-preprocessor-postcss] is a tool to complete tool to manage the different language preprocessors: _"transform CSS with the power of JavaScript. Auto-prefixing, future CSS syntaxes, modules, linting and more are possible with hundreds of PostCSS plugins"_.
+
+Basically, PostCSS can be written as pure CSS, hence applying the rules defined for naming, indentation, etc. Aside from that, the combination of selected plugins provide a set of features that most preprocessors have.
+
+The next rules can be applied, almost, to all the CSS languages.
 
 ### Structure
 
-Most of the preprocessed CSS languages use the same structure for the CSS, which do it more understandable and reduce the amount of code. It is mandatory to use it.
+Most of the preprocessed CSS languages use the same structure for the CSS, which do it more understandable and reduce the amount of code. This structure is based on nesting, and it is mandatory to be used.
 
 - Add always a blank line after properties if the next element is a class definition.
     - The whitespaces and blank line rules are also applied to this structure.
 - Indentation of inner blocks with 1 tab -2 whitespaces-.
 - Use `&` to avoid to write the same name if the children classes repeat it.
+
+Plugin for PostCSS: [_postcss-nested_][css-preprocessor-postcss-nested].
 
 #### Examples
 
@@ -229,7 +236,7 @@ Most of the preprocessed CSS languages use the same structure for the CSS, which
   color: #fff;
 }
 
-// code written with preprocessed CSS
+// previous code written with preprocessed CSS
 .module-name {
   &-class-name {
     color: #fff;
@@ -247,6 +254,43 @@ Most of the preprocessed CSS languages use the same structure for the CSS, which
     }
   }
 }
+```
+
+PostCSS provides also conditional and loop structures which improve the language.
+
+- [_postcss-conditionals_][css-preprocessor-postcss-conditionals]:
+```css
+$columns: 4;
+
+.grid {
+  @if $columns < 3 {
+    background-color: #fff;
+  }
+  @else {
+    background-color: #eee;
+  }
+}
+
+// result
+.grid {
+  background-color: #eee;
+}
+```
+- [_postcss-for_][css-preprocessor-postcss-for]:
+```css
+$columns: 4;
+
+@for $i from 1 to $columns {
+    .class-name-$i {
+      width: $(i)px;
+    }
+}
+
+// result
+.class-name-1 { width: 1px; }
+.class-name-2 { width: 2px; }
+.class-name-3 { width: 3px; }
+.class-name-4 { width: 4px; }
 ```
 
 ### Import
@@ -283,6 +327,10 @@ It can load simple CSS files, preprocessed files, coming from the source code st
 ```
 
 ### Variables
+
+Variables can be used for calculations, conditions, mixins, etc. It is recommended to create them in a separate file which can be imported by other stylesheets and be shareable.
+
+In PostCSS, variables are introduced with the plugin [postcss-simple-vars][css-preprocessor-postcss-simple-vars], check this repository for full documentation. 
 
 - Use meaningful names.
 - Use `kebab-case` to define the variable names.
@@ -326,6 +374,78 @@ The mixins are useful structures to share CSS code among classes. However, the c
 
 The recommendation is to use mixins if the code generated depends on some value given as parameter. Else, create a class with the code.
 
+Plugin for PostCSS: [_postcss-mixins_][css-preprocessor-postcss-mixins].
+
+Also, mixins allow transclusion, for that purpose, the mixin needs to use the at-rule `@mixin-content` as a statement in order to apply the transcluded content.
+
+It is also useful to know the `extend` feature: [_postcss-extend_][css-preprocessor-postcss-extend].
+
+#### Examples
+
+```css
+// transclude mixin definition
+@define-mixin transclude $text {
+  content: $text;
+  @mixin-content;
+}
+  
+// transclude mixin usage
+.foo {
+  content: 'mixin';
+
+  .bar {
+    @mixin transclude bar {
+      height: 100%;
+  
+      &:hover {
+        border: 1px solid #fff;
+      }
+    }
+  }
+}
+  
+// result
+.foo {
+  content: 'mixin';
+}
+  
+.foo .bar {
+  content: 'bar';
+  height: 100%;
+}
+  
+.foo .bar:hover {
+  border: 1px solid #fff;
+}
+```
+
+### Autoprefixer
+
+This feature helps the development process avoiding to use browser prefixes in the CSS properties, and also to transpile the same source code to be compatible with different browser versions.
+
+- The developer forgets about the vendor prefixes because are automatically added in transpiling time.
+- It reduces the source code.
+- It makes the code compatible with different browser versions.
+- It removes unnecessary prefixes if they are obsolete.
+- If a rule has been accepted, the new release of the tool removes the not longer necessary prefixes.
+
+Plugin for PostCSS: [_autoprefixer_][css-preprocessor-postcss-autoprefixer].
+
+#### Examples
+
+```css
+.tile {
+  transform: rotate(30deg)
+}
+
+// result
+.tile {
+  -webkit-transform: rotate(30deg)
+  -ms-transform: rotate(30deg)
+  transform: rotate(30deg)
+}
+```
+
 ## Linting tools
 
 In order to check most of the style rules, there is a configuration using the [stylelint] tool for several CSS languages. According to its documentation: _the linter is powered by PostCSS, so it can be configured and extended to understand any syntax that PostCSS can parse, including Sass, SugarSS, and Less_.
@@ -339,12 +459,21 @@ The stylelint configuration is in the repository [_js-linter-configs_][js-linter
 - [CSS Google Style Guide [Google GitHub IO]][css-google-style-guide]
 - [CSS Code Guide by @mdo [Codeguide]][css-code-guide-mdo]
 - [BEM - Block Element Modifier methodology][bem]
-- [stylelint]
+- [PostCSS][css-preprocessor-postcss]
+- [Stylelint][stylelint]
 
 [css-google-style-guide]: https://google.github.io/styleguide/htmlcssguide.html
 [css-code-guide-mdo]: http://codeguide.co/#css
 [css-preprocessor-less]: http://lesscss.org/
 [css-preprocessor-sass]: https://sass-lang.com/
+[css-preprocessor-postcss]: https://postcss.org/
+[css-preprocessor-postcss-simple-vars]: https://www.npmjs.com/package/postcss-simple-vars
+[css-preprocessor-postcss-conditionals]: https://www.npmjs.com/package/postcss-conditionals
+[css-preprocessor-postcss-for]: https://www.npmjs.com/package/postcss-for
+[css-preprocessor-postcss-nested]: https://www.npmjs.com/package/postcss-nested
+[css-preprocessor-postcss-mixins]: https://www.npmjs.com/package/postcss-mixins
+[css-preprocessor-postcss-extend]: https://www.npmjs.com/package/postcss-extend
+[css-preprocessor-postcss-autoprefixer]: https://www.npmjs.com/package/autoprefixer
 [bem]: http://getbem.com/
 [stylelint]: https://stylelint.io/
 [stylelint-config-adidas]: https://www.npmjs.com/package/stylelint-config-adidas
