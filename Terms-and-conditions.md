@@ -15,7 +15,7 @@ Besides this conditions, you also have to agree the [GitHub terms of service][gi
 
 If you use adidas open source software and/or contribute to it, you accept the terms described above.
 
-If you want to contact adidas regarding this, you can mail us at _software.engineering@adidas.com_, for software related questions create a new issue in the repository.
+If you want to contact adidas regarding this, you can mail us at _opensourcesoftware@adidas.com_, for software related questions create a new issue in the repository.
 
 Thank you and work with us for a better open source community.
 
