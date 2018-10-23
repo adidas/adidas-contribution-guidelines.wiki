@@ -7,5 +7,5 @@ In this section you can find the coding style guidelines for the different langu
     - [[HTML coding guidelines]].
     - [[JavaScript coding guidelines]].
     - [[TypeScript coding guidelines]].
-- _Java_: Java coding guidelines _TBD_.
+- [[Java coding guidelines]].
 - Other languages: _TBD_.
