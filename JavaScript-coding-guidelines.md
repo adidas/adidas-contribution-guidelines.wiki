@@ -477,7 +477,7 @@ var foo = new Foo();
 // correct
 function foo() {
   var logger = new Logger();
-  var index = 0,
+  var index = 0;
   var variableName, anotherVariableName;
 }
 
