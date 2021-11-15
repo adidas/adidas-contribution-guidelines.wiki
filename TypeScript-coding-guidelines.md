@@ -120,25 +120,21 @@ The JavaScript documentation is based on [_@use JSDoc_ format][use-jsdoc].
 
 ## Linting tools
 
-Unfortunately, [_ESLint_][eslint-tool] does not support TypeScript out of the box, although there are many projects adding plugins for it. [_TSLint_][tslint-tool] was chosen to be the default linting tool for TypeScript.
+The linter configuration is based on [_ESLint_][eslint-tool] and it is available in the repository [_js-linter-configs_][js-linter-configs].
 
-To replicate _ESLint_ rules, [_tslint-config-adidas_][tslint-config-adidas] module can be used.
-
-The configuration is in the repository [_js-linter-configs_][js-linter-configs].
+It can be used as NPM package: [_eslint-config-adidas-typescript_][eslint-config-adidas-typescript].
 
 ## Links of interest
 
 - [TypeScript Homepage][typescript-homepage]
 - [TypeScript specification][typescript-specification]
 - [ESLint Homepage [ESLint]][eslint-tool]
-- [TSLint Homepage [TSLint]][tslint-tool]
 - [JSDoc][use-jsdoc]
 
 [typescript-homepage]: http://www.typescriptlang.org/
 [typescript-specification]: https://github.com/Microsoft/TypeScript/blob/master/doc/spec.md
 [eslint-tool]: https://eslint.org/
-[tslint-tool]: https://github.com/palantir/tslint
 [js-linter-configs]: https://github.com/adidas/js-linter-configs
-[tslint-config-adidas]: https://www.npmjs.com/package/tslint-config-adidas
+[eslint-config-adidas-typescript]: https://www.npmjs.com/package/eslint-config-adidas-typescript
 [object-oriented-programming]: https://en.wikipedia.org/wiki/Object-oriented_programming
 [use-jsdoc]: http://usejsdoc.org/
